@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.SiyamMoshari" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">#0E6E6A</item>
+        <item name="android:navigationBarColor">#F3EEE4</item>
+    </style>
+</resources>
